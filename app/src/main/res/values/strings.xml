@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NavigationPractice</string>
+    <string name="main_tab">Главная</string>
+    <string name="news_tab">Новости</string>
+    <string name="search_tab">Поиск</string>
+    <string name="map_tab">Карта</string>
+    <string name="settings_tab">Настройки</string>
+</resources>
